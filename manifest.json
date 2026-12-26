@@ -1,23 +1,22 @@
-
 {
   "id": "./",
   "name": "INFINITINO ESCAPE ULTRA",
   "short_name": "INFINITINO",
-  "description": "فرار از ساختمان فیفا؛ مراقب اینفانتینیو باش!",
+  "description": "Escape from Infantino!",
   "lang": "fa",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "landscape",
-  "background_color": "#101020",
-  "theme_color": "#ff7628",
+  "background_color": "#101522",
+  "theme_color": "#7628ff",
   "icons": [
     {
       "src": "./icon.png",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
